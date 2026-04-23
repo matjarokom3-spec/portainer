@@ -23,7 +23,7 @@ export function SnapshotStats({
       </span>
       <span className="flex items-center gap-1">
         <Icon icon={memoryIcon} />
-        {humanize(snapshot.TotalMemory)}
+        {humanize(snapshot.TotalMemory, 0, 2)}
       </span>
     </span>
   );
